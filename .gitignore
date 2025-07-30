@@ -1,0 +1,6 @@
+bin/
+env/
+build/
+
+# :o what could this be?? you'll never know >:)
+jrunner.toml
