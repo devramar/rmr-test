@@ -45,7 +45,7 @@ public class Result
             return "SUCCESS";
 
         if( this.error != null )
-            return "FAILED(ASSERT): " + exception.getMessage();
+            return "FAILED(ASSERT): " + error.getMessage();
 
         if( this.exception != null )
             return "FAILED(EXCEPT): " + exception.getMessage();

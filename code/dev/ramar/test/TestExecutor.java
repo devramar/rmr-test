@@ -103,8 +103,6 @@ public class TestExecutor
         }
         catch(AssertionError ex)
         {
-            System.out.println("AssertionError occurred!");
-            ex.printStackTrace();
             return Result.Asserted(ex);
         }
         catch(Exception ex)
