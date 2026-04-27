@@ -4,6 +4,38 @@ import java.lang.invoke.*;
 import java.lang.reflect.*;
 import java.util.*;
 
+/// ## Executes dev.ramar.test.Test instances.
+/// 
+/// ### Construction
+/// Unit-test pipeline / related tests:
+/// say you have `com.package.name`. with jrunner, 
+/// you'd then create static void test methods under `test.package.name`.
+/// 
+/// in each class, you'd then build a test suite by doing the following:
+/// ```java
+/// TestUtil.Build("test.package.name",
+///   Class::MethodReference,
+///   Class::MethodReference
+/// );
+/// ```
+/// Note: the `name` parameter can be anything, package names is just nicer imo.
+/// 
+/// 
+/// ### Combination
+/// to orchestrate complete testing for the suite, TestExecutors can be combined.
+/// this is again, optimised for your convenience in TestUtil
+/// 
+/// ```java
+/// TestUtil.Test(ClassOne, ClassTwo, ClassThree)
+/// ```
+/// it will only pickup the tests you've declared, if you declare the following:
+/// ```java
+/// public static final TestExecutor EXECUTOR = TestUtil.Build("test.ramar.utils",
+///     FileLockTests::MultithreadTest,
+///     FileLockTests::MultiAccessTest
+/// );
+/// ```
+/// 
 public class TestExecutor
 {
 
