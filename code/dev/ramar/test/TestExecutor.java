@@ -147,7 +147,7 @@ public class TestExecutor
 
 
 
-    /// GPT-ADJUSTED (this shit dont know what its doing no more lmao)
+    /// GPT-ADJUSTED
     public TestExecutor report()
     {
         String[] lastParts = new String[0];
